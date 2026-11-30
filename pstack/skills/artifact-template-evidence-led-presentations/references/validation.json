@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-15",
+  "status": "passed",
+  "scope": "Manual behavioral evaluation with native Google Slides; no independent agent evaluation.",
+  "skillValidator": "quick_validate.py: Skill is valid!",
+  "snapshot": {
+    "slideCount": 15,
+    "privateOwnerOnly": true,
+    "nativeStructureEqualsSource": true,
+    "sourceUnmodified": true,
+    "comparison": "Complete native presentation excluding file-level identity/title and volatile revision/content URLs; source renders inspected."
+  },
+  "behavioralTests": [
+    {
+      "mode": "new-topic-same-style",
+      "topic": "Illustrative equipment checkout",
+      "pages": 3,
+      "roles": [
+        "overview with image on right",
+        "editable feature table",
+        "case with image on left"
+      ],
+      "result": "pass"
+    },
+    {
+      "mode": "restyle",
+      "pages": 3,
+      "palette": "navy/teal",
+      "font": "Arial",
+      "result": "pass after one consolidated repair",
+      "repair": "Reapplied weighted font family and bold to titles, definitions and table labels."
+    },
+    {
+      "mode": "locked-image",
+      "page": "p7",
+      "imageNativeObjectUnchanged": true,
+      "result": "pass"
+    }
+  ],
+  "structuralIssues": 0,
+  "visualQA": {
+    "allTestPagesRendered": 7,
+    "allTestPagesViewedFullSize": true,
+    "contactSheetInspected": true,
+    "repairPasses": 1,
+    "overflowOrOverlapObserved": false
+  },
+  "limitations": [
+    "No claim of universal automatic layout success; future new content still requires rendering and review.",
+    "Archived source quirks are documented and should not propagate to adaptations."
+  ],
+  "evidence": {
+    "reference": "../assets/contact-sheet.png",
+    "tests": "../assets/validation-contact.png"
+  },
+  "temporaryCloudTests": "Retained in private Drive. Automatic approval review rejected permanent deletion because explicit delete authorization was absent. Test deck: 1zrEKpeSzJOaSH63pAzdL-kEVFXEuKOyIGf8ntVRKkNw; illustration: 1IgBv2w8k2A4zpJty3KYSofK1evq66uJi. Local visual evidence is retained."
+}

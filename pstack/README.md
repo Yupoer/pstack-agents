@@ -140,6 +140,7 @@ to keep [`/poteto-mode`](./skills/poteto-mode/SKILL.md) on across turns, pick it
 | [`/interrogate`](./skills/interrogate/SKILL.md) | you have a diff and want different models to try to break it, keeping only findings a run proves. |
 | [`/automate-me`](./skills/automate-me/SKILL.md) | you want your own `-mode` skill, drafted from how you've actually worked. |
 | [`/make-bot-ui`](./skills/make-bot-ui/SKILL.md) | you want a page or dashboard whose buttons wake a Grok Bot over a webhook, including the sender-key handoff and Tailscale. |
+| [`/artifact-template-evidence-led-presentations`](./skills/artifact-template-evidence-led-presentations/SKILL.md) | you want to create or revise an evidence-led presentation with varied layouts, a consistent visual system, and the saved Google Slides exemplars. |
 | [`/setup-pstack`](./skills/setup-pstack/SKILL.md) | you want to pick which models pstack uses per role. detects your models and writes a config rule. |
 | [`/maintain-pstack`](./skills/maintain-pstack/SKILL.md) | you want to check original upstream, directly push locally verified source to the Codex fork, and install the published version locally. |
 | [`/reflect`](./skills/reflect/SKILL.md) | a long task landed and you want the recipe captured as a skill edit. |
