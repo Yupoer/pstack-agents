@@ -24,8 +24,8 @@ try {
         Write-Log 'repo already current'
     }
     if (Get-Command claude -ErrorAction SilentlyContinue) {
-        claude plugin marketplace update cursor-plugins 2>&1 | ForEach-Object { Write-Log "claude: $_" }
-        claude plugin update pstack@cursor-plugins 2>&1 | ForEach-Object { Write-Log "claude: $_" }
+        claude plugin marketplace update pstack-agents 2>&1 | ForEach-Object { Write-Log "claude: $_" }
+        claude plugin update pstack@pstack-agents 2>&1 | ForEach-Object { Write-Log "claude: $_" }
     }
 } catch {
     Write-Log "ERROR: $($_.Exception.Message)"
