@@ -1,0 +1,7 @@
+interface:
+  display_name: "Evidence Led Presentations"
+  short_description: "Varied slide layouts with a consistent evidence-led style"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-evidence-led-presentations to create a presentation on my topic, choosing varied page layouts while preserving the saved visual style."
+policy:
+  allow_implicit_invocation: true
