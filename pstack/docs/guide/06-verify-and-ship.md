@@ -28,6 +28,16 @@ Ask for the proof as an artifact you can inspect yourself: the failing test and 
 
 For a small diff you don't fully trust, [`/blast-radius`](../../skills/blast-radius/SKILL.md) finds what it could break elsewhere. It finds the one fact that makes the change safe and proves that fact by running code, not by arguing for it.
 
+## Prove a visual change with `/visual-verify`
+
+A screenshot you picked by hand proves the frame you chose, not the motion around it. For any change with a screen, such as a layout, an animation, a prototype, or a simulator app, type:
+
+```text
+/visual-verify check the pane swap on ipad and phone
+```
+
+[`/visual-verify`](../../skills/visual-verify/SKILL.md) runs a scripted scenario, records it, and finds where each step's motion starts. It returns one labelled contact sheet per scenario and a report.json of assertions. Read the assertions first, then one sheet per scenario. Open raw video only when a sheet is ambiguous.
+
 ## Vet a measured number with `/benchmark-checklist`
 
 A before-and-after number is the easiest evidence to get wrong by accident. A warm cache, a debug build on one side, or work that never ran inside the timed region can each produce a convincing speedup. Before you report or act on a number, type:

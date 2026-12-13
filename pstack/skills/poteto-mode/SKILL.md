@@ -31,6 +31,7 @@ The remaining triggers live only here:
 - Consequential state transitions, concurrency, retries, cancellation, or consistency → rerun the project's formal verification. Use **maintain-formal-verification-skill** or **create-formal-verification-skill** when coverage is missing.
 - A meaningful execution constraint, such as a hot path or an import boundary → **principle-encode-lessons-in-structure** with the project's own tools.
 - UI, visual prototypes, diagrams, or charts → read [visual design guidance](references/visual-design.md).
+- Any change with a screen (UI, motion, layout, HTML prototype, simulator app) → verify with **visual-verify** before calling it done. Pure CLI or back-end work is exempt.
 - CI latency audits → read [CI performance diagnosis](../benchmark-checklist/references/ci-performance.md). Failed CI or CD and gate changes → read [CI recovery](references/ci-recovery.md).
 
 ## Principles
@@ -61,7 +62,7 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 
 **Verification**
 
-- **Prove It Works.** After a task, before declaring done. Verify against the real artifact, not a proxy or "it compiles".
+- **Prove It Works.** After a task, before declaring done. Verify against the real artifact, not a proxy or "it compiles". For anything with a screen, the real artifact is a **visual-verify** run: report.json assertions plus one contact sheet per scenario.
 - **Fix Root Causes.** Debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.
 - **Sequence Work into Verifiable Units** (**principle-sequence-verifiable-units**). Multi-step work (sweeps, migrations, runs of similar edits) and how you stack commits and PRs. Break work into small units that each end in a check, verify each before the next, and order delivery so the sequence proves itself.
 - **Test Behavior, Not Implementation.** Writing, changing, or keeping a test. Assert what the code's users can observe, so the test fails when that behavior breaks and keeps passing when only the internals change.

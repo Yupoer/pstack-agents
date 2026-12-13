@@ -1,0 +1,1 @@
+{"name":"visual-verify-web","private":true,"type":"module","description":"playwright-core only (no browser download); uses system Google Chrome","dependencies":{"playwright-core":"^1.66.0"}}

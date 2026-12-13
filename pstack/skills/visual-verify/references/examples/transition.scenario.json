@@ -1,0 +1,7 @@
+{ "name": "transition", "target": "transition.html", "viewports": ["phone", "desktop"],
+  "steps": [
+    { "name": "initial", "goto": true, "assert": [{ "visible": "#box" }] },
+    { "name": "move", "click": "#go", "durationMs": 600, "assert": [{ "style": "#box", "prop": "background-color", "equals": "rgb(34, 119, 204)" }] },
+    { "name": "back", "click": "#go", "durationMs": 600 }
+  ],
+  "assert": [{ "noHOverflow": true }, { "inViewport": "#box" }] }
